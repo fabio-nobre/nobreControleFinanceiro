@@ -1,0 +1,27 @@
+<div class="grid grid-cols-12 gap-4">
+
+  <!-- SALDO -->
+  <div class="col-span-12 md:col-span-4">
+    <app-balance-card titulo="Saldo" [valor]="saldo">
+    </app-balance-card>
+  </div>
+
+  <!-- RECEITAS -->
+  <div class="col-span-12 md:col-span-4">
+    <app-balance-card titulo="Receitas" [valor]="receitas">
+    </app-balance-card>
+  </div>
+
+  <!-- DESPESAS -->
+  <div class="col-span-12 md:col-span-4">
+    <app-balance-card titulo="Despesas" [valor]="despesas">
+    </app-balance-card>
+  </div>
+
+  <!-- GRÁFICO -->
+  <div class="col-span-12">
+    <app-category-chart [data]="gastosPorCategoria">
+    </app-category-chart>
+  </div>
+
+</div>
